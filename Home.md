@@ -1,0 +1,56 @@
+- Action
+    - [ ] browse
+        - [x] Blob
+        - [x] Blame
+        - [x] Diff
+        - [x] Repository
+        - [x] Tree
+        - [ ] Commit
+        - [ ] PR
+        - [ ] Issue
+    - [x] checkout
+    - [ ] commit
+        - [x] Commit on close
+        - [ ] Commit by action
+    - [x] discard
+    - [x] edit
+    - [x] index
+        - [x] add
+        - [x] rm
+        - [x] reset
+        - [x] stage
+        - [x] unstage
+        - [x] toggle
+    - [x] show
+    - [ ] log
+        - [ ] revert
+        - [ ]
+    - [ ] branch
+    - [ ] blame
+    - [ ] diff
+    - [ ] patch
+    - [ ] chaperone
+- Command
+    - [x] browse
+    - [x] commit
+    - [x] edit
+    - [x] grep
+    - [x] log
+    - [x] show
+    - [x] status
+    - [ ] tree
+    - [ ] branch
+    - [ ] blame
+    - [ ] diff
+        - [ ] one window
+        - [ ] two window
+        - [ ] three window
+        - [ ] diff ls
+    - [ ] patch
+    - [ ] chaperone
+    - [ ] cd/lcd
+- Misc
+    - [ ] Command alias
+    - [ ] Python interface
+    - [ ] deoplete support
+    - [ ] denite support
